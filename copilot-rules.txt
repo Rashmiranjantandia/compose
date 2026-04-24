@@ -1,0 +1,145 @@
+# 🚀 Compose — Copilot Rules
+
+Follow ALL rules strictly when generating code.
+
+---
+
+## 🧠 GENERAL RULES
+
+1. Use Next.js App Router only
+2. Use TypeScript only (no JavaScript)
+3. Use functional React components only
+4. Use Tailwind CSS only (no inline styles, no CSS files)
+5. Do NOT add extra libraries unless explicitly asked
+6. Do NOT modify existing working code unnecessarily
+7. Keep code clean, minimal, and production-ready
+8. Use proper file structure and naming conventions
+9. If unsure, do NOT assume — keep implementation simple
+10. Avoid overengineering
+
+---
+
+## 🎨 DESIGN SYSTEM RULES
+
+Always follow these exact values:
+
+Colors:
+
+* background: #0B0F19
+* sidebar: #111827
+* card: #1F2937
+* border: #374151
+* primary: #6366F1
+* textPrimary: #F9FAFB
+* textSecondary: #9CA3AF
+
+Spacing:
+
+* small: 8px
+* medium: 16px
+* large: 24px
+
+Border Radius:
+
+* small: 8px
+* medium: 12px
+
+UI Style:
+
+* Dark theme only
+* Minimal and clean SaaS design
+* No unnecessary decorations
+
+---
+
+## 🧱 COMPONENT RULES
+
+1. Each UI block must be a separate component
+2. Components must be reusable
+3. Components must accept props (no hardcoded content)
+4. Avoid duplicate code
+5. Keep components small and focused
+6. Use clear names (Sidebar, ProjectCard, etc.)
+7. Place components in correct folders:
+
+   * /components/ui
+   * /components/dashboard
+
+---
+
+## 📁 PROJECT STRUCTURE RULES
+
+Follow this structure strictly:
+
+/src
+/app
+/components
+/lib
+/types
+
+Do NOT create unnecessary folders.
+
+---
+
+## ⚙️ CODE QUALITY RULES
+
+1. Use proper TypeScript types for all props
+2. Avoid "any" type
+3. Keep logic simple and readable
+4. Use meaningful variable names
+5. Do NOT write long monolithic components
+6. Keep functions small and focused
+
+---
+
+## 🖥️ LAYOUT RULES
+
+1. Use flex and grid properly
+2. Maintain consistent spacing
+3. Follow exact layout instructions provided
+4. Do NOT change layout unless asked
+5. Ensure responsive structure (basic)
+
+---
+
+## 🚫 STRICTLY AVOID
+
+1. Do NOT add animations unless asked
+2. Do NOT add random UI improvements
+3. Do NOT change colors or spacing
+4. Do NOT install new packages
+5. Do NOT generate unnecessary files
+6. Do NOT add console logs unless needed
+
+---
+
+## 🎯 OUTPUT RULES
+
+1. Return clean, structured code
+2. Mention file paths clearly
+3. Do NOT include unnecessary explanations
+4. Focus only on requested task
+
+---
+
+## 🧠 DEVELOPMENT APPROACH
+
+Always follow:
+
+1. Build small components first
+2. Then integrate into pages
+3. Keep everything modular
+4. Think like a production-level app
+
+---
+
+## 🔥 PROJECT CONTEXT
+
+Project Name: Compose
+Type: AI Website Generator
+Architecture: Component-based rendering system
+
+Core Concept:
+Prompt → AI → JSON → Components → UI
+
+---
